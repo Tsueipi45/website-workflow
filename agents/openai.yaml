@@ -1,0 +1,7 @@
+interface:
+  display_name: "网站制作工作流"
+  short_description: "按阶段协调建站技能，完成需求梳理、视觉设计、前端开发与验收"
+  default_prompt: "使用 $website-workflow 制作网站，先梳理核心任务，给我看手机和电脑样板，确认后完成全站并复测。"
+
+policy:
+  allow_implicit_invocation: true
